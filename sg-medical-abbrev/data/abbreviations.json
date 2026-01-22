@@ -1,0 +1,738 @@
+[
+  {
+    "id": "sgh",
+    "abbreviation": "SGH",
+    "full_name": "Singapore General Hospital",
+    "description": "Singapore's largest and oldest hospital, a tertiary hospital offering a comprehensive range of medical specialties and services.",
+    "category": "Singapore Hospitals",
+    "related": ["TTSH", "NUH", "CGH"]
+  },
+  {
+    "id": "ttsh",
+    "abbreviation": "TTSH",
+    "full_name": "Tan Tock Seng Hospital",
+    "description": "Second-largest acute care general hospital in Singapore, known for infectious diseases and geriatric medicine.",
+    "category": "Singapore Hospitals",
+    "related": ["SGH", "NCID", "IMH"]
+  },
+  {
+    "id": "nuh",
+    "abbreviation": "NUH",
+    "full_name": "National University Hospital",
+    "description": "Academic medical center and tertiary hospital, affiliated with National University of Singapore.",
+    "category": "Singapore Hospitals",
+    "related": ["SGH", "NUHS", "NUS"]
+  },
+  {
+    "id": "kkh",
+    "abbreviation": "KKH",
+    "full_name": "KK Women's and Children's Hospital",
+    "description": "Specialized hospital for women's and children's healthcare, largest of its kind in Singapore.",
+    "category": "Singapore Hospitals",
+    "related": ["SGH", "NUH"]
+  },
+  {
+    "id": "cgh",
+    "abbreviation": "CGH",
+    "full_name": "Changi General Hospital",
+    "description": "Multi-disciplinary hospital serving the eastern region of Singapore.",
+    "category": "Singapore Hospitals",
+    "related": ["SGH", "TTSH"]
+  },
+  {
+    "id": "ntfgh",
+    "abbreviation": "NTFGH",
+    "full_name": "Ng Teng Fong General Hospital",
+    "description": "General and acute care hospital in Jurong, western Singapore.",
+    "category": "Singapore Hospitals",
+    "related": "JCH"
+  },
+  {
+    "id": "akh",
+    "abbreviation": "AKH",
+    "full_name": "Alexandra Hospital",
+    "description": "Community hospital providing intermediate and long-term care services.",
+    "category": "Singapore Hospitals",
+    "related": ["CGH", "SGH"]
+  },
+  {
+    "id": "skh",
+    "abbreviation": "SKH",
+    "full_name": "Sengkang General Hospital",
+    "description": "General hospital serving the north-eastern region of Singapore.",
+    "category": "Singapore Hospitals",
+    "related": ["CGH", "TTSH"]
+  },
+  {
+    "id": "imh",
+    "abbreviation": "IMH",
+    "full_name": "Institute of Mental Health",
+    "description": "Singapore's only tertiary psychiatric hospital providing comprehensive mental health services.",
+    "category": "Singapore Hospitals",
+    "related": ["TTSH", "MOH"]
+  },
+  {
+    "id": "nccs",
+    "abbreviation": "NCCS",
+    "full_name": "National Cancer Centre Singapore",
+    "description": "Specialist center for cancer treatment and research.",
+    "category": "Singapore Hospitals",
+    "related": ["SGH", "NCC"]
+  },
+  {
+    "id": "nhc",
+    "abbreviation": "NHC",
+    "full_name": "National Heart Centre Singapore",
+    "description": "Specialist center for cardiovascular diseases.",
+    "category": "Singapore Hospitals",
+    "related": ["SGH", "NCCS"]
+  },
+  {
+    "id": "ncid",
+    "abbreviation": "NCID",
+    "full_name": "National Centre for Infectious Diseases",
+    "description": "National facility for infectious disease management, research, and training.",
+    "category": "Singapore Hospitals",
+    "related": ["TTSH", "MOH"]
+  },
+  {
+    "id": "moh",
+    "abbreviation": "MOH",
+    "full_name": "Ministry of Health",
+    "description": "Singapore government ministry responsible for healthcare policies and systems.",
+    "category": "Singapore Healthcare System",
+    "related": ["CPF", "MediShield Life", "Medisave"]
+  },
+  {
+    "id": "cpf",
+    "abbreviation": "CPF",
+    "full_name": "Central Provident Fund",
+    "description": "Comprehensive social security system enabling working Singapore Citizens and Permanent Residents to save for retirement, healthcare, and housing.",
+    "category": "Singapore Healthcare System",
+    "related": ["Medisave", "MediShield Life", "MOH"]
+  },
+  {
+    "id": "medisave",
+    "abbreviation": "Medisave",
+    "full_name": "Medisave",
+    "description": "National medical savings scheme under CPF, helps individuals save for medical expenses.",
+    "category": "Singapore Healthcare System",
+    "related": ["CPF", "MediShield Life", "MediSave"]
+  },
+  {
+    "id": "medishield-life",
+    "abbreviation": "MediShield Life",
+    "full_name": "MediShield Life",
+    "description": "Basic health insurance plan for all Singapore Citizens and Permanent Residents, covering large hospital bills and certain outpatient treatments.",
+    "category": "Singapore Healthcare System",
+    "related": ["Medisave", "CPF", "MOH"]
+  },
+  {
+    "id": "medifund",
+    "abbreviation": "MediFund",
+    "full_name": "MediFund",
+    "description": "Medical endowment fund as a safety net for Singaporeans who cannot afford their medical bills despite government subsidies.",
+    "category": "Singapore Healthcare System",
+    "related": ["Medisave", "MediShield Life"]
+  },
+  {
+    "id": "chas",
+    "abbreviation": "CHAS",
+    "full_name": "Community Health Assist Scheme",
+    "description": "Scheme enabling Singapore Citizens to receive subsidies for medical and dental care at participating general practitioners and dental clinics.",
+    "category": "Singapore Healthcare System",
+    "related": ["MOH", "Polyclinic"]
+  },
+  {
+    "id": "pcn",
+    "abbreviation": "PCN",
+    "full_name": "Primary Care Network",
+    "description": "Network of family doctors and medical providers working together to provide quality primary care.",
+    "category": "Singapore Healthcare System",
+    "related": ["CHAS", "GP"]
+  },
+  {
+    "id": "gp",
+    "abbreviation": "GP",
+    "full_name": "General Practitioner",
+    "description": "Primary care doctor who treats acute and chronic illnesses and provides preventive care.",
+    "category": "Medical Professionals",
+    "related": ["CHAS", "PCN", "Polyclinic"]
+  },
+  {
+    "id": "mo",
+    "abbreviation": "MO",
+    "full_name": "Medical Officer",
+    "description": "Junior doctor, typically in training or recently graduated.",
+    "category": "Medical Professionals",
+    "related": ["HO", "Registrar", "Consultant"]
+  },
+  {
+    "id": "ho",
+    "abbreviation": "HO",
+    "full_name": "House Officer",
+    "description": "Junior doctor in first year of practice after graduating from medical school.",
+    "category": "Medical Professionals",
+    "related": ["MO", "Registrar"]
+  },
+  {
+    "id": "registrar",
+    "abbreviation": "Registrar",
+    "full_name": "Registrar",
+    "description": "Doctor undergoing specialist training, senior to MO but junior to Consultant.",
+    "category": "Medical Professionals",
+    "related": ["MO", "Consultant", "SR"]
+  },
+  {
+    "id": "sr",
+    "abbreviation": "SR",
+    "full_name": "Senior Resident / Senior Registrar",
+    "description": "Senior doctor in advanced specialist training.",
+    "category": "Medical Professionals",
+    "related": ["Registrar", "Consultant"]
+  },
+  {
+    "id": "consultant",
+    "abbreviation": "Consultant",
+    "full_name": "Consultant",
+    "description": "Fully qualified specialist doctor, typically heads a medical team.",
+    "category": "Medical Professionals",
+    "related": ["Registrar", "SR"]
+  },
+  {
+    "id": "sn",
+    "abbreviation": "SN",
+    "full_name": "Staff Nurse",
+    "description": "Registered nurse providing direct patient care.",
+    "category": "Nursing",
+    "related": ["EN", "CN", "NUM"]
+  },
+  {
+    "id": "en",
+    "abbreviation": "EN",
+    "full_name": "Enrolled Nurse",
+    "description": "Nurse with basic nursing diploma, works under supervision of registered nurses.",
+    "category": "Nursing",
+    "related": ["SN", "CN"]
+  },
+  {
+    "id": "cn",
+    "abbreviation": "CN",
+    "full_name": "Charge Nurse",
+    "description": "Senior nurse managing a ward or unit.",
+    "category": "Nursing",
+    "related": ["SN", "NUM", "AN"]
+  },
+  {
+    "id": "num",
+    "abbreviation": "NUM",
+    "full_name": "Nurse Unit Manager",
+    "description": "Senior nurse administrator managing nursing operations of a unit or department.",
+    "category": "Nursing",
+    "related": ["CN", "SN"]
+  },
+  {
+    "id": "an",
+    "abbreviation": "AN",
+    "full_name": "Advanced Practice Nurse",
+    "description": "Nurse with advanced training and clinical expertise in a specialty area.",
+    "category": "Nursing",
+    "related": ["CN", "SN"]
+  },
+  {
+    "id": "ed",
+    "abbreviation": "ED",
+    "full_name": "Emergency Department",
+    "description": "Hospital department providing immediate treatment for acute illnesses and injuries.",
+    "category": "Hospital Departments",
+    "related": ["A&E", "ICU", "HDU"]
+  },
+  {
+    "id": "ae",
+    "abbreviation": "A&E",
+    "full_name": "Accident & Emergency",
+    "description": "Another term for Emergency Department.",
+    "category": "Hospital Departments",
+    "related": ["ED", "Trauma"]
+  },
+  {
+    "id": "icu",
+    "abbreviation": "ICU",
+    "full_name": "Intensive Care Unit",
+    "description": "Specialized unit for critically ill patients requiring close monitoring and life support.",
+    "category": "Hospital Departments",
+    "related": ["HDU", "ED", "CCU"]
+  },
+  {
+    "id": "hdu",
+    "abbreviation": "HDU",
+    "full_name": "High Dependency Unit",
+    "description": "Intermediate care unit for patients who need more monitoring than general ward but less than ICU.",
+    "category": "Hospital Departments",
+    "related": ["ICU", "ED"]
+  },
+  {
+    "id": "ccu",
+    "abbreviation": "CCU",
+    "full_name": "Coronary Care Unit / Critical Care Unit",
+    "description": "Specialized unit for patients with heart conditions or critical illnesses.",
+    "category": "Hospital Departments",
+    "related": ["ICU", "NHC"]
+  },
+  {
+    "id": "ot",
+    "abbreviation": "OT",
+    "full_name": "Operating Theatre",
+    "description": "Surgical suite where operations are performed.",
+    "category": "Hospital Departments",
+    "related": ["Recovery", "Day Surgery"]
+  },
+  {
+    "id": "sot",
+    "abbreviation": "SOT",
+    "full_name": "Specialist Outpatient Clinic",
+    "description": "Outpatient clinic where specialists see patients for consultations.",
+    "category": "Hospital Departments",
+    "related": ["GP", "Polyclinic"]
+  },
+  {
+    "id": "bp",
+    "abbreviation": "BP",
+    "full_name": "Blood Pressure",
+    "description": "Measurement of the force of blood against artery walls.",
+    "category": "Clinical Terms",
+    "related": ["HR", "RR", "Temp"]
+  },
+  {
+    "id": "hr",
+    "abbreviation": "HR",
+    "full_name": "Heart Rate",
+    "description": "Number of heartbeats per minute.",
+    "category": "Clinical Terms",
+    "related": ["BP", "PR", "Pulse"]
+  },
+  {
+    "id": "rr",
+    "abbreviation": "RR",
+    "full_name": "Respiratory Rate",
+    "description": "Number of breaths taken per minute.",
+    "category": "Clinical Terms",
+    "related": ["BP", "HR", "SpO2"]
+  },
+  {
+    "id": "temp",
+    "abbreviation": "Temp",
+    "full_name": "Temperature",
+    "description": "Body temperature measurement.",
+    "category": "Clinical Terms",
+    "related": ["BP", "HR", "Fever"]
+  },
+  {
+    "id": "spo2",
+    "abbreviation": "SpO2",
+    "full_name": "Oxygen Saturation",
+    "description": "Percentage of oxygen in the blood, measured by pulse oximetry.",
+    "category": "Clinical Terms",
+    "related": ["RR", "O2", "ABG"]
+  },
+  {
+    "id": "fbc",
+    "abbreviation": "FBC",
+    "full_name": "Full Blood Count",
+    "description": "Blood test measuring red cells, white cells, platelets, hemoglobin, and hematocrit.",
+    "category": "Laboratory Tests",
+    "related": ["CBC", "Hb", "WBC"]
+  },
+  {
+    "id": "cbc",
+    "abbreviation": "CBC",
+    "full_name": "Complete Blood Count",
+    "description": "Same as FBC, commonly used term in some countries.",
+    "category": "Laboratory Tests",
+    "related": ["FBC", "Hb", "WBC"]
+  },
+  {
+    "id": "ufeme",
+    "abbreviation": "UFEME",
+    "full_name": "Urine Full Examination and Microscopy",
+    "description": "Comprehensive urine test examining appearance, chemical composition, and microscopic elements.",
+    "category": "Laboratory Tests",
+    "related": ["Urinalysis", "FEME"]
+  },
+  {
+    "id": "rft",
+    "abbreviation": "RFT",
+    "full_name": "Renal Function Test",
+    "description": "Blood test measuring kidney function, includes creatinine and urea.",
+    "category": "Laboratory Tests",
+    "related": ["Creatinine", "Urea", "eGFR"]
+  },
+  {
+    "id": "lft",
+    "abbreviation": "LFT",
+    "full_name": "Liver Function Test",
+    "description": "Blood test measuring liver enzymes and function.",
+    "category": "Laboratory Tests",
+    "related": ["ALT", "AST", "Bilirubin"]
+  },
+  {
+    "id": "tft",
+    "abbreviation": "TFT",
+    "full_name": "Thyroid Function Test",
+    "description": "Blood test measuring thyroid hormone levels.",
+    "category": "Laboratory Tests",
+    "related": ["TSH", "T3", "T4"]
+  },
+  {
+    "id": "ecg",
+    "abbreviation": "ECG",
+    "full_name": "Electrocardiogram",
+    "description": "Test recording electrical activity of the heart.",
+    "category": "Diagnostic Tests",
+    "related": ["EKG", "Cardiac", "NHC"]
+  },
+  {
+    "id": "cxr",
+    "abbreviation": "CXR",
+    "full_name": "Chest X-Ray",
+    "description": "X-ray imaging of the chest to examine lungs, heart, and chest wall.",
+    "category": "Diagnostic Tests",
+    "related": ["CT", "MRI", "Radiology"]
+  },
+  {
+    "id": "ct",
+    "abbreviation": "CT",
+    "full_name": "Computed Tomography",
+    "description": "Advanced imaging technique using X-rays to create detailed cross-sectional images.",
+    "category": "Diagnostic Tests",
+    "related": ["MRI", "CXR", "Scan"]
+  },
+  {
+    "id": "mri",
+    "abbreviation": "MRI",
+    "full_name": "Magnetic Resonance Imaging",
+    "description": "Imaging technique using magnetic fields and radio waves to create detailed body images.",
+    "category": "Diagnostic Tests",
+    "related": ["CT", "Scan"]
+  },
+  {
+    "id": "usg",
+    "abbreviation": "USG",
+    "full_name": "Ultrasonography / Ultrasound",
+    "description": "Imaging technique using sound waves to visualize internal organs.",
+    "category": "Diagnostic Tests",
+    "related": ["USS", "Scan"]
+  },
+  {
+    "id": "prn",
+    "abbreviation": "PRN",
+    "full_name": "Pro Re Nata (as needed)",
+    "description": "Medication to be given only when necessary, not on a regular schedule.",
+    "category": "Medication Orders",
+    "related": ["BD", "TDS", "QID"]
+  },
+  {
+    "id": "bd",
+    "abbreviation": "BD",
+    "full_name": "Bis Die (twice daily)",
+    "description": "Medication to be taken two times per day.",
+    "category": "Medication Orders",
+    "related": ["TDS", "QID", "OD"]
+  },
+  {
+    "id": "tds",
+    "abbreviation": "TDS",
+    "full_name": "Ter Die Sumendum (three times daily)",
+    "description": "Medication to be taken three times per day.",
+    "category": "Medication Orders",
+    "related": ["BD", "QID", "OD"]
+  },
+  {
+    "id": "qid",
+    "abbreviation": "QID",
+    "full_name": "Quater In Die (four times daily)",
+    "description": "Medication to be taken four times per day.",
+    "category": "Medication Orders",
+    "related": ["TDS", "BD"]
+  },
+  {
+    "id": "od",
+    "abbreviation": "OD",
+    "full_name": "Omne In Die (once daily)",
+    "description": "Medication to be taken once per day.",
+    "category": "Medication Orders",
+    "related": ["BD", "TDS"]
+  },
+  {
+    "id": "stat",
+    "abbreviation": "STAT",
+    "full_name": "Statim (immediately)",
+    "description": "Medication or procedure to be done immediately.",
+    "category": "Medication Orders",
+    "related": ["PRN", "Emergency"]
+  },
+  {
+    "id": "po",
+    "abbreviation": "PO",
+    "full_name": "Per Os (by mouth)",
+    "description": "Medication to be taken orally.",
+    "category": "Medication Orders",
+    "related": ["IV", "IM", "SC"]
+  },
+  {
+    "id": "iv",
+    "abbreviation": "IV",
+    "full_name": "Intravenous",
+    "description": "Medication or fluid given directly into a vein.",
+    "category": "Medication Orders",
+    "related": ["IM", "SC", "PO"]
+  },
+  {
+    "id": "im",
+    "abbreviation": "IM",
+    "full_name": "Intramuscular",
+    "description": "Medication injected into a muscle.",
+    "category": "Medication Orders",
+    "related": ["IV", "SC", "PO"]
+  },
+  {
+    "id": "sc",
+    "abbreviation": "SC / SQ",
+    "full_name": "Subcutaneous",
+    "description": "Medication injected under the skin.",
+    "category": "Medication Orders",
+    "related": ["IM", "IV"]
+  },
+  {
+    "id": "npo",
+    "abbreviation": "NPO / NBM",
+    "full_name": "Nil Per Os / Nil By Mouth",
+    "description": "Patient should not eat or drink anything.",
+    "category": "Clinical Instructions",
+    "related": ["Fasting", "Pre-op"]
+  },
+  {
+    "id": "tca",
+    "abbreviation": "TCA",
+    "full_name": "To Come Again",
+    "description": "Patient to return for follow-up appointment.",
+    "category": "Clinical Instructions",
+    "related": ["Follow-up", "Review"]
+  },
+  {
+    "id": "tco",
+    "abbreviation": "TCO",
+    "full_name": "To Come Office",
+    "description": "Patient to return to clinic office for follow-up.",
+    "category": "Clinical Instructions",
+    "related": ["TCA", "Follow-up"]
+  },
+  {
+    "id": "dama",
+    "abbreviation": "DAMA",
+    "full_name": "Discharged Against Medical Advice",
+    "description": "Patient left hospital against doctor's recommendations.",
+    "category": "Clinical Instructions",
+    "related": ["Discharge", "AOR"]
+  },
+  {
+    "id": "lama",
+    "abbreviation": "LAMA",
+    "full_name": "Left Against Medical Advice",
+    "description": "Patient left hospital without completing treatment, against medical advice.",
+    "category": "Clinical Instructions",
+    "related": ["DAMA", "AOR"]
+  },
+  {
+    "id": "dnr",
+    "abbreviation": "DNR",
+    "full_name": "Do Not Resuscitate",
+    "description": "Medical order indicating no CPR should be performed if patient's heart stops.",
+    "category": "Clinical Instructions",
+    "related": ["Advanced Care Planning", "End of Life"]
+  },
+  {
+    "id": "acp",
+    "abbreviation": "ACP",
+    "full_name": "Advanced Care Planning",
+    "description": "Process of planning for future healthcare decisions.",
+    "category": "Clinical Instructions",
+    "related": ["DNR", "End of Life"]
+  },
+  {
+    "id": "gi",
+    "abbreviation": "GI",
+    "full_name": "Gastrointestinal",
+    "description": "Relating to the stomach and intestines.",
+    "category": "Medical Specialties",
+    "related": ["Gastro", "Endoscopy"]
+  },
+  {
+    "id": "cvs",
+    "abbreviation": "CVS",
+    "full_name": "Cardiovascular System",
+    "description": "Heart and blood vessel system.",
+    "category": "Medical Specialties",
+    "related": ["Cardiology", "NHC"]
+  },
+  {
+    "id": "resp",
+    "abbreviation": "Resp",
+    "full_name": "Respiratory",
+    "description": "Relating to breathing and lungs.",
+    "category": "Medical Specialties",
+    "related": ["Pulmonology", "CXR"]
+  },
+  {
+    "id": "neuro",
+    "abbreviation": "Neuro",
+    "full_name": "Neurology",
+    "description": "Medical specialty dealing with nervous system disorders.",
+    "category": "Medical Specialties",
+    "related": ["CNS", "Brain"]
+  },
+  {
+    "id": "ortho",
+    "abbreviation": "Ortho",
+    "full_name": "Orthopedics",
+    "description": "Medical specialty dealing with bones, joints, and muscles.",
+    "category": "Medical Specialties",
+    "related": ["MSK", "Fracture"]
+  },
+  {
+    "id": "obs",
+    "abbreviation": "O&G / Obs",
+    "full_name": "Obstetrics and Gynecology",
+    "description": "Medical specialty dealing with pregnancy, childbirth, and female reproductive health.",
+    "category": "Medical Specialties",
+    "related": ["KKH", "Maternity"]
+  },
+  {
+    "id": "paeds",
+    "abbreviation": "Paeds",
+    "full_name": "Paediatrics",
+    "description": "Medical specialty dealing with children's health.",
+    "category": "Medical Specialties",
+    "related": ["KKH", "Children"]
+  },
+  {
+    "id": "dm",
+    "abbreviation": "DM",
+    "full_name": "Diabetes Mellitus",
+    "description": "Chronic condition affecting blood sugar regulation.",
+    "category": "Common Diagnoses",
+    "related": ["HbA1c", "Glucose", "Endocrine"]
+  },
+  {
+    "id": "htn",
+    "abbreviation": "HTN",
+    "full_name": "Hypertension",
+    "description": "High blood pressure.",
+    "category": "Common Diagnoses",
+    "related": ["BP", "CVS", "Cardiology"]
+  },
+  {
+    "id": "ihd",
+    "abbreviation": "IHD",
+    "full_name": "Ischemic Heart Disease",
+    "description": "Heart disease caused by reduced blood flow to the heart.",
+    "category": "Common Diagnoses",
+    "related": ["CAD", "MI", "NHC"]
+  },
+  {
+    "id": "cad",
+    "abbreviation": "CAD",
+    "full_name": "Coronary Artery Disease",
+    "description": "Disease of the coronary arteries, usually due to atherosclerosis.",
+    "category": "Common Diagnoses",
+    "related": ["IHD", "MI", "CVS"]
+  },
+  {
+    "id": "mi",
+    "abbreviation": "MI",
+    "full_name": "Myocardial Infarction",
+    "description": "Heart attack - death of heart muscle due to blocked blood flow.",
+    "category": "Common Diagnoses",
+    "related": ["IHD", "CAD", "STEMI", "NSTEMI"]
+  },
+  {
+    "id": "cva",
+    "abbreviation": "CVA",
+    "full_name": "Cerebrovascular Accident",
+    "description": "Stroke - brain damage due to interrupted blood supply.",
+    "category": "Common Diagnoses",
+    "related": ["Stroke", "TIA", "Neuro"]
+  },
+  {
+    "id": "copd",
+    "abbreviation": "COPD",
+    "full_name": "Chronic Obstructive Pulmonary Disease",
+    "description": "Progressive lung disease causing breathing difficulties.",
+    "category": "Common Diagnoses",
+    "related": ["Resp", "CXR", "SOB"]
+  },
+  {
+    "id": "ckd",
+    "abbreviation": "CKD",
+    "full_name": "Chronic Kidney Disease",
+    "description": "Progressive loss of kidney function over time.",
+    "category": "Common Diagnoses",
+    "related": ["RFT", "Creatinine", "eGFR"]
+  },
+  {
+    "id": "uti",
+    "abbreviation": "UTI",
+    "full_name": "Urinary Tract Infection",
+    "description": "Infection of the urinary system.",
+    "category": "Common Diagnoses",
+    "related": ["UFEME", "Urine", "Dysuria"]
+  },
+  {
+    "id": "urti",
+    "abbreviation": "URTI",
+    "full_name": "Upper Respiratory Tract Infection",
+    "description": "Infection of the nose, throat, and airways.",
+    "category": "Common Diagnoses",
+    "related": ["LRTI", "Resp", "Common Cold"]
+  },
+  {
+    "id": "lrti",
+    "abbreviation": "LRTI",
+    "full_name": "Lower Respiratory Tract Infection",
+    "description": "Infection of the lungs and lower airways.",
+    "category": "Common Diagnoses",
+    "related": ["URTI", "Pneumonia", "CXR"]
+  },
+  {
+    "id": "mc",
+    "abbreviation": "MC",
+    "full_name": "Medical Certificate",
+    "description": "Document certifying illness and need for sick leave.",
+    "category": "Administrative",
+    "related": ["Sick Leave", "GP"]
+  },
+  {
+    "id": "mmc",
+    "abbreviation": "MMC",
+    "full_name": "Malaysian Medical Council",
+    "description": "Regulatory body for medical practitioners in Malaysia (often referenced in Singapore due to proximity).",
+    "category": "Administrative",
+    "related": ["SMC"]
+  },
+  {
+    "id": "smc",
+    "abbreviation": "SMC",
+    "full_name": "Singapore Medical Council",
+    "description": "Statutory board that maintains the register of medical practitioners and regulates professional conduct.",
+    "category": "Administrative",
+    "related": ["MOH", "Medical Registration"]
+  },
+  {
+    "id": "sns",
+    "abbreviation": "SNB",
+    "full_name": "Singapore Nursing Board",
+    "description": "Statutory board regulating nursing profession in Singapore.",
+    "category": "Administrative",
+    "related": ["SMC", "MOH", "Nursing"]
+  }
+]
