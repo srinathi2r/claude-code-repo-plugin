@@ -734,5 +734,877 @@
     "description": "Statutory board regulating nursing profession in Singapore.",
     "category": "Administrative",
     "related": ["SMC", "MOH", "Nursing"]
+  },
+  {
+    "id": "sach",
+    "abbreviation": "SACH",
+    "full_name": "St. Andrew's Community Hospital",
+    "description": "Community hospital providing intermediate and long-term care, rehabilitation, and palliative care services.",
+    "category": "Singapore Hospitals",
+    "related": ["SGH", "Community Hospital"]
+  },
+  {
+    "id": "aic",
+    "abbreviation": "AIC",
+    "full_name": "Agency for Integrated Care",
+    "description": "Government agency coordinating care across medical, social, and community sectors to support aging and vulnerable populations.",
+    "category": "Singapore Healthcare System",
+    "related": ["MOH", "Community Care"]
+  },
+  {
+    "id": "ndcs",
+    "abbreviation": "NDCS",
+    "full_name": "National Dental Centre Singapore",
+    "description": "Specialist dental center providing comprehensive dental care and oral health services.",
+    "category": "Singapore Hospitals",
+    "related": ["SGH", "Dental"]
+  },
+  {
+    "id": "snec",
+    "abbreviation": "SNEC",
+    "full_name": "Singapore National Eye Centre",
+    "description": "National specialist center for eye care and ophthalmology.",
+    "category": "Singapore Hospitals",
+    "related": ["SGH", "Ophthalmology"]
+  },
+  {
+    "id": "nnuh",
+    "abbreviation": "NNI",
+    "full_name": "National Neuroscience Institute",
+    "description": "Specialist center for neurology, neurosurgery, and neuroradiology services.",
+    "category": "Singapore Hospitals",
+    "related": ["SGH", "TTSH", "Neuro"]
+  },
+  {
+    "id": "nsc",
+    "abbreviation": "NSC",
+    "full_name": "National Skin Centre",
+    "description": "Specialist center for dermatology and skin diseases.",
+    "category": "Singapore Hospitals",
+    "related": ["SGH", "Dermatology"]
+  },
+  {
+    "id": "nuhs",
+    "abbreviation": "NUHS",
+    "full_name": "National University Health System",
+    "description": "Academic health system comprising NUH, NUHP, NUHS Primary Care Network, and other institutions.",
+    "category": "Singapore Healthcare System",
+    "related": ["NUH", "NUS"]
+  },
+  {
+    "id": "shp",
+    "abbreviation": "SHP",
+    "full_name": "SingHealth Polyclinics",
+    "description": "Network of polyclinics under SingHealth providing primary healthcare services.",
+    "category": "Singapore Healthcare System",
+    "related": ["CHAS", "PCN", "GP"]
+  },
+  {
+    "id": "nhg",
+    "abbreviation": "NHG",
+    "full_name": "National Healthcare Group",
+    "description": "Healthcare cluster managing public hospitals including TTSH, Woodlands Health Campus, and primary care network.",
+    "category": "Singapore Healthcare System",
+    "related": ["TTSH", "MOH"]
+  },
+  {
+    "id": "hba1c",
+    "abbreviation": "HbA1c",
+    "full_name": "Hemoglobin A1c / Glycated Hemoglobin",
+    "description": "Blood test measuring average blood glucose levels over past 2-3 months, used to diagnose and monitor diabetes.",
+    "category": "Laboratory Tests",
+    "related": ["DM", "Glucose", "FBS"]
+  },
+  {
+    "id": "egfr",
+    "abbreviation": "eGFR",
+    "full_name": "Estimated Glomerular Filtration Rate",
+    "description": "Calculated measure of kidney function based on serum creatinine, age, sex, and race. Normal is >90 mL/min/1.73m².",
+    "category": "Laboratory Tests",
+    "related": ["RFT", "Creatinine", "CKD"]
+  },
+  {
+    "id": "troponin",
+    "abbreviation": "Troponin",
+    "full_name": "Cardiac Troponin",
+    "description": "Protein released when heart muscle is damaged, elevated in myocardial infarction. Troponin I and T are specific markers.",
+    "category": "Laboratory Tests",
+    "related": ["MI", "ACS", "NHC"]
+  },
+  {
+    "id": "d-dimer",
+    "abbreviation": "D-dimer",
+    "full_name": "D-dimer",
+    "description": "Blood test measuring fibrin degradation, elevated in clotting disorders, used to rule out DVT and PE.",
+    "category": "Laboratory Tests",
+    "related": ["DVT", "PE", "Coagulation"]
+  },
+  {
+    "id": "crp",
+    "abbreviation": "CRP",
+    "full_name": "C-Reactive Protein",
+    "description": "Marker of inflammation in the body, elevated in infections, autoimmune diseases, and inflammatory conditions.",
+    "category": "Laboratory Tests",
+    "related": ["ESR", "Infection", "Inflammation"]
+  },
+  {
+    "id": "esr",
+    "abbreviation": "ESR",
+    "full_name": "Erythrocyte Sedimentation Rate",
+    "description": "Blood test measuring rate at which red blood cells settle, indicates inflammation.",
+    "category": "Laboratory Tests",
+    "related": ["CRP", "Inflammation"]
+  },
+  {
+    "id": "ldl",
+    "abbreviation": "LDL",
+    "full_name": "Low-Density Lipoprotein",
+    "description": "Bad cholesterol that can build up in arteries, target <2.6 mmol/L for high-risk patients.",
+    "category": "Laboratory Tests",
+    "related": ["HDL", "Cholesterol", "Lipid Profile"]
+  },
+  {
+    "id": "hdl",
+    "abbreviation": "HDL",
+    "full_name": "High-Density Lipoprotein",
+    "description": "Good cholesterol that removes excess cholesterol from arteries, higher levels are protective.",
+    "category": "Laboratory Tests",
+    "related": ["LDL", "Cholesterol", "CVS"]
+  },
+  {
+    "id": "tsh",
+    "abbreviation": "TSH",
+    "full_name": "Thyroid Stimulating Hormone",
+    "description": "Hormone that regulates thyroid function, elevated in hypothyroidism, low in hyperthyroidism.",
+    "category": "Laboratory Tests",
+    "related": ["TFT", "T3", "T4"]
+  },
+  {
+    "id": "alt",
+    "abbreviation": "ALT",
+    "full_name": "Alanine Aminotransferase",
+    "description": "Liver enzyme, elevated in liver damage or disease.",
+    "category": "Laboratory Tests",
+    "related": ["AST", "LFT", "Hepatitis"]
+  },
+  {
+    "id": "ast",
+    "abbreviation": "AST",
+    "full_name": "Aspartate Aminotransferase",
+    "description": "Enzyme found in liver and heart, elevated in liver disease, heart attack, or muscle damage.",
+    "category": "Laboratory Tests",
+    "related": ["ALT", "LFT"]
+  },
+  {
+    "id": "alp",
+    "abbreviation": "ALP",
+    "full_name": "Alkaline Phosphatase",
+    "description": "Enzyme found in liver and bone, elevated in liver disease, bone disorders, or bile duct obstruction.",
+    "category": "Laboratory Tests",
+    "related": ["LFT", "GGT"]
+  },
+  {
+    "id": "bilirubin",
+    "abbreviation": "Bilirubin",
+    "full_name": "Bilirubin",
+    "description": "Yellow pigment from red blood cell breakdown, elevated causes jaundice. Measured as total, direct, and indirect.",
+    "category": "Laboratory Tests",
+    "related": ["LFT", "Jaundice", "Hepatitis"]
+  },
+  {
+    "id": "inr",
+    "abbreviation": "INR",
+    "full_name": "International Normalized Ratio",
+    "description": "Blood test measuring clotting time, used to monitor warfarin therapy. Target range typically 2-3.",
+    "category": "Laboratory Tests",
+    "related": ["PT", "Warfarin", "Anticoagulation"]
+  },
+  {
+    "id": "aptt",
+    "abbreviation": "APTT",
+    "full_name": "Activated Partial Thromboplastin Time",
+    "description": "Blood test measuring clotting time, used to monitor heparin therapy and detect clotting disorders.",
+    "category": "Laboratory Tests",
+    "related": ["PT", "INR", "Heparin"]
+  },
+  {
+    "id": "pt",
+    "abbreviation": "PT",
+    "full_name": "Prothrombin Time",
+    "description": "Blood test measuring how long blood takes to clot, used with INR to monitor anticoagulation.",
+    "category": "Laboratory Tests",
+    "related": ["INR", "APTT", "Coagulation"]
+  },
+  {
+    "id": "fbs",
+    "abbreviation": "FBS",
+    "full_name": "Fasting Blood Sugar / Fasting Blood Glucose",
+    "description": "Blood glucose level after fasting 8+ hours. Normal <5.6 mmol/L, diabetes ≥7.0 mmol/L.",
+    "category": "Laboratory Tests",
+    "related": ["HbA1c", "OGTT", "DM"]
+  },
+  {
+    "id": "rbs",
+    "abbreviation": "RBS",
+    "full_name": "Random Blood Sugar / Random Blood Glucose",
+    "description": "Blood glucose level taken at any time without fasting. Diabetes diagnosed if ≥11.1 mmol/L with symptoms.",
+    "category": "Laboratory Tests",
+    "related": ["FBS", "HbA1c", "DM"]
+  },
+  {
+    "id": "ogtt",
+    "abbreviation": "OGTT",
+    "full_name": "Oral Glucose Tolerance Test",
+    "description": "Test measuring blood glucose at intervals after drinking glucose solution, used to diagnose diabetes and gestational diabetes.",
+    "category": "Laboratory Tests",
+    "related": ["FBS", "GDM", "DM"]
+  },
+  {
+    "id": "abg",
+    "abbreviation": "ABG",
+    "full_name": "Arterial Blood Gas",
+    "description": "Blood test measuring oxygen, carbon dioxide, and pH levels in arterial blood to assess respiratory and metabolic function.",
+    "category": "Laboratory Tests",
+    "related": ["SpO2", "pH", "ICU"]
+  },
+  {
+    "id": "wbc",
+    "abbreviation": "WBC",
+    "full_name": "White Blood Cell Count",
+    "description": "Number of white blood cells, elevated in infection or inflammation, low in immune suppression.",
+    "category": "Laboratory Tests",
+    "related": ["FBC", "Neutrophils", "Infection"]
+  },
+  {
+    "id": "hb",
+    "abbreviation": "Hb",
+    "full_name": "Hemoglobin",
+    "description": "Protein in red blood cells carrying oxygen. Low levels indicate anemia. Normal: Male 13-17 g/dL, Female 12-15 g/dL.",
+    "category": "Laboratory Tests",
+    "related": ["FBC", "Anemia", "RBC"]
+  },
+  {
+    "id": "plt",
+    "abbreviation": "Plt",
+    "full_name": "Platelet Count",
+    "description": "Number of platelets in blood, important for clotting. Normal 150-400 × 10⁹/L. Low causes bleeding risk.",
+    "category": "Laboratory Tests",
+    "related": ["FBC", "Thrombocytopenia"]
+  },
+  {
+    "id": "urea",
+    "abbreviation": "Urea",
+    "full_name": "Blood Urea / BUN",
+    "description": "Waste product filtered by kidneys, elevated in kidney disease or dehydration.",
+    "category": "Laboratory Tests",
+    "related": ["Creatinine", "RFT", "eGFR"]
+  },
+  {
+    "id": "creatinine",
+    "abbreviation": "Creatinine",
+    "full_name": "Serum Creatinine",
+    "description": "Waste product from muscle metabolism, filtered by kidneys. Elevated indicates kidney impairment.",
+    "category": "Laboratory Tests",
+    "related": ["eGFR", "RFT", "CKD"]
+  },
+  {
+    "id": "albumin",
+    "abbreviation": "Albumin",
+    "full_name": "Serum Albumin",
+    "description": "Main protein in blood plasma, low levels indicate malnutrition, liver disease, or kidney disease.",
+    "category": "Laboratory Tests",
+    "related": ["LFT", "Protein"]
+  },
+  {
+    "id": "sodium",
+    "abbreviation": "Na+",
+    "full_name": "Sodium",
+    "description": "Electrolyte important for fluid balance and nerve function. Normal 135-145 mmol/L.",
+    "category": "Laboratory Tests",
+    "related": ["K+", "Electrolytes", "UE"]
+  },
+  {
+    "id": "potassium",
+    "abbreviation": "K+",
+    "full_name": "Potassium",
+    "description": "Electrolyte crucial for heart rhythm and muscle function. Normal 3.5-5.0 mmol/L. Dangerous if too high or low.",
+    "category": "Laboratory Tests",
+    "related": ["Na+", "Electrolytes", "ECG"]
+  },
+  {
+    "id": "calcium",
+    "abbreviation": "Ca2+",
+    "full_name": "Calcium",
+    "description": "Electrolyte important for bones, muscles, and nerves. Normal 2.1-2.6 mmol/L.",
+    "category": "Laboratory Tests",
+    "related": ["Bone", "PTH", "Vitamin D"]
+  },
+  {
+    "id": "lipid-profile",
+    "abbreviation": "Lipid Profile",
+    "full_name": "Lipid Panel / Lipid Profile",
+    "description": "Blood test measuring cholesterol levels including total cholesterol, LDL, HDL, and triglycerides.",
+    "category": "Laboratory Tests",
+    "related": ["LDL", "HDL", "Cholesterol"]
+  },
+  {
+    "id": "afp",
+    "abbreviation": "AFP",
+    "full_name": "Alpha-Fetoprotein",
+    "description": "Tumor marker elevated in liver cancer, testicular cancer, or pregnancy.",
+    "category": "Laboratory Tests",
+    "related": ["HCC", "NCCS", "Cancer"]
+  },
+  {
+    "id": "cea",
+    "abbreviation": "CEA",
+    "full_name": "Carcinoembryonic Antigen",
+    "description": "Tumor marker used to monitor colorectal cancer and other cancers.",
+    "category": "Laboratory Tests",
+    "related": ["Cancer", "NCCS"]
+  },
+  {
+    "id": "psa",
+    "abbreviation": "PSA",
+    "full_name": "Prostate-Specific Antigen",
+    "description": "Protein produced by prostate, elevated in prostate cancer, BPH, or prostatitis.",
+    "category": "Laboratory Tests",
+    "related": ["Prostate", "Cancer", "BPH"]
+  },
+  {
+    "id": "acs",
+    "abbreviation": "ACS",
+    "full_name": "Acute Coronary Syndrome",
+    "description": "Umbrella term for conditions causing sudden reduced blood flow to heart including unstable angina, NSTEMI, and STEMI.",
+    "category": "Common Diagnoses",
+    "related": ["MI", "STEMI", "NSTEMI", "NHC"]
+  },
+  {
+    "id": "stemi",
+    "abbreviation": "STEMI",
+    "full_name": "ST-Elevation Myocardial Infarction",
+    "description": "Severe heart attack with complete blockage of coronary artery, requires immediate intervention.",
+    "category": "Common Diagnoses",
+    "related": ["MI", "ACS", "PCI", "NHC"]
+  },
+  {
+    "id": "nstemi",
+    "abbreviation": "NSTEMI",
+    "full_name": "Non-ST-Elevation Myocardial Infarction",
+    "description": "Heart attack with partial blockage of coronary artery, less severe than STEMI but still serious.",
+    "category": "Common Diagnoses",
+    "related": ["MI", "ACS", "STEMI"]
+  },
+  {
+    "id": "af",
+    "abbreviation": "AF / AFib",
+    "full_name": "Atrial Fibrillation",
+    "description": "Irregular heart rhythm increasing stroke risk, requires anticoagulation.",
+    "category": "Common Diagnoses",
+    "related": ["CVS", "Stroke", "Warfarin"]
+  },
+  {
+    "id": "chf",
+    "abbreviation": "CHF",
+    "full_name": "Congestive Heart Failure",
+    "description": "Condition where heart cannot pump blood effectively, causes fluid buildup in lungs and body.",
+    "category": "Common Diagnoses",
+    "related": ["HF", "CVS", "NHC"]
+  },
+  {
+    "id": "pe",
+    "abbreviation": "PE",
+    "full_name": "Pulmonary Embolism",
+    "description": "Blood clot in lung arteries, life-threatening condition causing chest pain and shortness of breath.",
+    "category": "Common Diagnoses",
+    "related": ["DVT", "D-dimer", "Resp"]
+  },
+  {
+    "id": "dvt",
+    "abbreviation": "DVT",
+    "full_name": "Deep Vein Thrombosis",
+    "description": "Blood clot in deep vein, usually leg, can break off and cause pulmonary embolism.",
+    "category": "Common Diagnoses",
+    "related": ["PE", "D-dimer", "Anticoagulation"]
+  },
+  {
+    "id": "tia",
+    "abbreviation": "TIA",
+    "full_name": "Transient Ischemic Attack",
+    "description": "Mini-stroke with temporary symptoms, warning sign for future stroke.",
+    "category": "Common Diagnoses",
+    "related": ["CVA", "Stroke", "Neuro"]
+  },
+  {
+    "id": "gerd",
+    "abbreviation": "GERD",
+    "full_name": "Gastroesophageal Reflux Disease",
+    "description": "Chronic acid reflux causing heartburn and potential esophageal damage.",
+    "category": "Common Diagnoses",
+    "related": ["GI", "PPI", "Endoscopy"]
+  },
+  {
+    "id": "ibs",
+    "abbreviation": "IBS",
+    "full_name": "Irritable Bowel Syndrome",
+    "description": "Functional GI disorder causing abdominal pain, bloating, and altered bowel habits.",
+    "category": "Common Diagnoses",
+    "related": ["GI", "IBD"]
+  },
+  {
+    "id": "ibd",
+    "abbreviation": "IBD",
+    "full_name": "Inflammatory Bowel Disease",
+    "description": "Chronic inflammation of GI tract including Crohn's disease and ulcerative colitis.",
+    "category": "Common Diagnoses",
+    "related": ["Crohn's", "UC", "GI"]
+  },
+  {
+    "id": "ckd-stages",
+    "abbreviation": "CKD Stages",
+    "full_name": "Chronic Kidney Disease Stages 1-5",
+    "description": "CKD staged by eGFR: Stage 1 (≥90), 2 (60-89), 3a (45-59), 3b (30-44), 4 (15-29), 5 (<15 or dialysis).",
+    "category": "Common Diagnoses",
+    "related": ["CKD", "eGFR", "Dialysis"]
+  },
+  {
+    "id": "esrd",
+    "abbreviation": "ESRD / ESKD",
+    "full_name": "End-Stage Renal Disease / End-Stage Kidney Disease",
+    "description": "Final stage of chronic kidney disease requiring dialysis or kidney transplant.",
+    "category": "Common Diagnoses",
+    "related": ["CKD", "Dialysis", "Transplant"]
+  },
+  {
+    "id": "bph",
+    "abbreviation": "BPH",
+    "full_name": "Benign Prostatic Hyperplasia",
+    "description": "Non-cancerous enlargement of prostate gland causing urinary symptoms in older men.",
+    "category": "Common Diagnoses",
+    "related": ["PSA", "Prostate", "Urology"]
+  },
+  {
+    "id": "gbs",
+    "abbreviation": "GBS",
+    "full_name": "Guillain-Barré Syndrome",
+    "description": "Rare autoimmune disorder causing progressive muscle weakness and paralysis.",
+    "category": "Common Diagnoses",
+    "related": ["Neuro", "Autoimmune"]
+  },
+  {
+    "id": "ms",
+    "abbreviation": "MS",
+    "full_name": "Multiple Sclerosis",
+    "description": "Chronic autoimmune disease affecting brain and spinal cord causing varied neurological symptoms.",
+    "category": "Common Diagnoses",
+    "related": ["Neuro", "Autoimmune", "MRI"]
+  },
+  {
+    "id": "parkinsons",
+    "abbreviation": "PD",
+    "full_name": "Parkinson's Disease",
+    "description": "Progressive neurological disorder causing tremor, rigidity, and movement difficulties.",
+    "category": "Common Diagnoses",
+    "related": ["Neuro", "Movement Disorder"]
+  },
+  {
+    "id": "alzheimers",
+    "abbreviation": "AD",
+    "full_name": "Alzheimer's Disease",
+    "description": "Most common cause of dementia, progressive brain disorder affecting memory and cognition.",
+    "category": "Common Diagnoses",
+    "related": ["Dementia", "Neuro", "Geriatric"]
+  },
+  {
+    "id": "ra",
+    "abbreviation": "RA",
+    "full_name": "Rheumatoid Arthritis",
+    "description": "Autoimmune disease causing chronic joint inflammation, pain, and deformity.",
+    "category": "Common Diagnoses",
+    "related": ["Autoimmune", "Rheumatology", "Arthritis"]
+  },
+  {
+    "id": "sle",
+    "abbreviation": "SLE",
+    "full_name": "Systemic Lupus Erythematosus",
+    "description": "Autoimmune disease affecting multiple organs including skin, joints, kidneys, and brain.",
+    "category": "Common Diagnoses",
+    "related": ["Autoimmune", "Rheumatology"]
+  },
+  {
+    "id": "oa",
+    "abbreviation": "OA",
+    "full_name": "Osteoarthritis",
+    "description": "Degenerative joint disease causing cartilage breakdown, pain, and stiffness, common in elderly.",
+    "category": "Common Diagnoses",
+    "related": ["Arthritis", "Ortho", "MSK"]
+  },
+  {
+    "id": "asthma",
+    "abbreviation": "Asthma",
+    "full_name": "Asthma",
+    "description": "Chronic respiratory condition causing airway inflammation, wheezing, and breathing difficulty.",
+    "category": "Common Diagnoses",
+    "related": ["Resp", "Inhaler", "SOB"]
+  },
+  {
+    "id": "pneumonia",
+    "abbreviation": "Pneumonia",
+    "full_name": "Pneumonia",
+    "description": "Lung infection causing inflammation of air sacs, fever, cough, and breathing difficulty.",
+    "category": "Common Diagnoses",
+    "related": ["LRTI", "CXR", "Resp"]
+  },
+  {
+    "id": "tb",
+    "abbreviation": "TB",
+    "full_name": "Tuberculosis",
+    "description": "Bacterial infection primarily affecting lungs, requires prolonged antibiotic treatment.",
+    "category": "Common Diagnoses",
+    "related": ["NCID", "CXR", "Infection"]
+  },
+  {
+    "id": "covid",
+    "abbreviation": "COVID-19",
+    "full_name": "Coronavirus Disease 2019",
+    "description": "Infectious disease caused by SARS-CoV-2 virus causing respiratory and systemic symptoms.",
+    "category": "Common Diagnoses",
+    "related": ["NCID", "Pandemic", "PCR"]
+  },
+  {
+    "id": "dengue",
+    "abbreviation": "Dengue",
+    "full_name": "Dengue Fever",
+    "description": "Mosquito-borne viral infection common in Singapore causing fever, rash, and body aches.",
+    "category": "Common Diagnoses",
+    "related": ["NCID", "Tropical Disease"]
+  },
+  {
+    "id": "gdm",
+    "abbreviation": "GDM",
+    "full_name": "Gestational Diabetes Mellitus",
+    "description": "Diabetes diagnosed during pregnancy, usually resolves after delivery but increases future diabetes risk.",
+    "category": "Common Diagnoses",
+    "related": ["DM", "OGTT", "O&G", "KKH"]
+  },
+  {
+    "id": "pre-eclampsia",
+    "abbreviation": "Pre-eclampsia",
+    "full_name": "Pre-eclampsia",
+    "description": "Pregnancy complication with high blood pressure and organ damage, requires monitoring and early delivery if severe.",
+    "category": "Common Diagnoses",
+    "related": ["HTN", "O&G", "KKH"]
+  },
+  {
+    "id": "pci",
+    "abbreviation": "PCI",
+    "full_name": "Percutaneous Coronary Intervention",
+    "description": "Procedure to open blocked coronary arteries using balloon and stent, primary treatment for STEMI.",
+    "category": "Procedures",
+    "related": ["STEMI", "Angioplasty", "NHC"]
+  },
+  {
+    "id": "cabg",
+    "abbreviation": "CABG",
+    "full_name": "Coronary Artery Bypass Graft",
+    "description": "Open heart surgery creating new route around blocked coronary arteries using vessel grafts.",
+    "category": "Procedures",
+    "related": ["CAD", "IHD", "NHC"]
+  },
+  {
+    "id": "ogd",
+    "abbreviation": "OGD",
+    "full_name": "Oesophagogastroduodenoscopy",
+    "description": "Endoscopy examining esophagus, stomach, and duodenum using camera scope.",
+    "category": "Procedures",
+    "related": ["Endoscopy", "GI", "GERD"]
+  },
+  {
+    "id": "colonoscopy",
+    "abbreviation": "Colonoscopy",
+    "full_name": "Colonoscopy",
+    "description": "Endoscopy examining entire colon using camera scope, used for cancer screening and diagnosis.",
+    "category": "Procedures",
+    "related": ["GI", "Colon Cancer", "Polyp"]
+  },
+  {
+    "id": "ercp",
+    "abbreviation": "ERCP",
+    "full_name": "Endoscopic Retrograde Cholangiopancreatography",
+    "description": "Procedure examining bile and pancreatic ducts using endoscope and X-ray.",
+    "category": "Procedures",
+    "related": ["GI", "Biliary", "Pancreas"]
+  },
+  {
+    "id": "cpr",
+    "abbreviation": "CPR",
+    "full_name": "Cardiopulmonary Resuscitation",
+    "description": "Emergency procedure with chest compressions and rescue breaths to restore circulation and breathing.",
+    "category": "Procedures",
+    "related": ["Code Blue", "ACLS", "Resuscitation"]
+  },
+  {
+    "id": "intubation",
+    "abbreviation": "Intubation",
+    "full_name": "Endotracheal Intubation",
+    "description": "Insertion of breathing tube into trachea to maintain airway and provide mechanical ventilation.",
+    "category": "Procedures",
+    "related": ["Ventilator", "ICU", "Airway"]
+  },
+  {
+    "id": "lumbar-puncture",
+    "abbreviation": "LP",
+    "full_name": "Lumbar Puncture / Spinal Tap",
+    "description": "Procedure inserting needle into spinal canal to collect cerebrospinal fluid for testing.",
+    "category": "Procedures",
+    "related": ["Meningitis", "Neuro", "CSF"]
+  },
+  {
+    "id": "dialysis",
+    "abbreviation": "Dialysis",
+    "full_name": "Hemodialysis / Peritoneal Dialysis",
+    "description": "Artificial kidney treatment filtering blood when kidneys fail. HD uses machine, PD uses abdominal lining.",
+    "category": "Procedures",
+    "related": ["ESRD", "CKD", "Renal"]
+  },
+  {
+    "id": "biopsy",
+    "abbreviation": "Biopsy",
+    "full_name": "Tissue Biopsy",
+    "description": "Removal of small tissue sample for microscopic examination to diagnose disease, especially cancer.",
+    "category": "Procedures",
+    "related": ["Cancer", "Pathology", "NCCS"]
+  },
+  {
+    "id": "ppi",
+    "abbreviation": "PPI",
+    "full_name": "Proton Pump Inhibitor",
+    "description": "Medication reducing stomach acid production, used for GERD and ulcers. Examples: omeprazole, pantoprazole.",
+    "category": "Medications",
+    "related": ["GERD", "Ulcer", "GI"]
+  },
+  {
+    "id": "acei",
+    "abbreviation": "ACE-I",
+    "full_name": "Angiotensin Converting Enzyme Inhibitor",
+    "description": "Blood pressure medication also protective for heart and kidneys. Examples: enalapril, lisinopril. Ends in -pril.",
+    "category": "Medications",
+    "related": ["HTN", "BP", "ARB"]
+  },
+  {
+    "id": "arb",
+    "abbreviation": "ARB",
+    "full_name": "Angiotensin Receptor Blocker",
+    "description": "Blood pressure medication similar to ACE-I without cough side effect. Examples: losartan, valsartan. Ends in -sartan.",
+    "category": "Medications",
+    "related": ["HTN", "BP", "ACE-I"]
+  },
+  {
+    "id": "beta-blocker",
+    "abbreviation": "BB / β-blocker",
+    "full_name": "Beta Blocker",
+    "description": "Medication slowing heart rate and reducing blood pressure. Examples: metoprolol, atenolol. Ends in -olol.",
+    "category": "Medications",
+    "related": ["HTN", "AF", "CVS"]
+  },
+  {
+    "id": "ccb",
+    "abbreviation": "CCB",
+    "full_name": "Calcium Channel Blocker",
+    "description": "Blood pressure medication relaxing blood vessels. Examples: amlodipine, nifedipine. Ends in -dipine.",
+    "category": "Medications",
+    "related": ["HTN", "BP", "Angina"]
+  },
+  {
+    "id": "statin",
+    "abbreviation": "Statin",
+    "full_name": "HMG-CoA Reductase Inhibitor",
+    "description": "Cholesterol-lowering medication. Examples: atorvastatin, simvastatin, rosuvastatin. Ends in -statin.",
+    "category": "Medications",
+    "related": ["LDL", "Cholesterol", "CVS"]
+  },
+  {
+    "id": "doac",
+    "abbreviation": "DOAC",
+    "full_name": "Direct Oral Anticoagulant",
+    "description": "Newer blood thinners, easier to use than warfarin. Examples: rivaroxaban, apixaban, dabigatran.",
+    "category": "Medications",
+    "related": ["AF", "DVT", "Warfarin"]
+  },
+  {
+    "id": "warfarin",
+    "abbreviation": "Warfarin",
+    "full_name": "Warfarin",
+    "description": "Older anticoagulant requiring INR monitoring, used for AF, DVT, PE, mechanical heart valves.",
+    "category": "Medications",
+    "related": ["INR", "AF", "DOAC"]
+  },
+  {
+    "id": "nsaid",
+    "abbreviation": "NSAID",
+    "full_name": "Non-Steroidal Anti-Inflammatory Drug",
+    "description": "Pain and inflammation medication. Examples: ibuprofen, naproxen, diclofenac. Caution in kidney disease and GI ulcers.",
+    "category": "Medications",
+    "related": ["Pain", "Inflammation"]
+  },
+  {
+    "id": "antibiotic",
+    "abbreviation": "Abx",
+    "full_name": "Antibiotics",
+    "description": "Medication killing or inhibiting bacteria. Common classes: penicillins, cephalosporins, fluoroquinolones, macrolides.",
+    "category": "Medications",
+    "related": ["Infection", "Sepsis"]
+  },
+  {
+    "id": "insulin",
+    "abbreviation": "Insulin",
+    "full_name": "Insulin",
+    "description": "Hormone injected to control blood sugar in diabetes. Types: rapid, short, intermediate, long-acting.",
+    "category": "Medications",
+    "related": ["DM", "HbA1c", "Glucose"]
+  },
+  {
+    "id": "metformin",
+    "abbreviation": "Metformin",
+    "full_name": "Metformin",
+    "description": "First-line oral medication for type 2 diabetes, reduces glucose production by liver.",
+    "category": "Medications",
+    "related": ["DM", "T2DM"]
+  },
+  {
+    "id": "gcs",
+    "abbreviation": "GCS",
+    "full_name": "Glasgow Coma Scale",
+    "description": "Neurological scale measuring consciousness level. Score 3-15: Eye (1-4) + Verbal (1-5) + Motor (1-6).",
+    "category": "Clinical Scoring",
+    "related": ["Neuro", "Consciousness", "ICU"]
+  },
+  {
+    "id": "mmse",
+    "abbreviation": "MMSE",
+    "full_name": "Mini-Mental State Examination",
+    "description": "Cognitive screening tool scored out of 30, used to assess dementia and cognitive impairment.",
+    "category": "Clinical Scoring",
+    "related": ["Dementia", "Geriatric", "Cognition"]
+  },
+  {
+    "id": "moca",
+    "abbreviation": "MoCA",
+    "full_name": "Montreal Cognitive Assessment",
+    "description": "Cognitive screening tool more sensitive than MMSE for mild cognitive impairment, scored out of 30.",
+    "category": "Clinical Scoring",
+    "related": ["MMSE", "Dementia", "Cognition"]
+  },
+  {
+    "id": "bmi",
+    "abbreviation": "BMI",
+    "full_name": "Body Mass Index",
+    "description": "Weight (kg) / Height² (m²). Categories: <18.5 underweight, 18.5-22.9 normal (Asian), 23-27.5 overweight, >27.5 obese.",
+    "category": "Clinical Measurements",
+    "related": ["Obesity", "Nutrition"]
+  },
+  {
+    "id": "adl",
+    "abbreviation": "ADL",
+    "full_name": "Activities of Daily Living",
+    "description": "Basic self-care activities: bathing, dressing, eating, toileting, transferring, continence. Used to assess functional independence.",
+    "category": "Clinical Assessment",
+    "related": ["IADL", "Geriatric", "Rehab"]
+  },
+  {
+    "id": "mdt",
+    "abbreviation": "MDT",
+    "full_name": "Multidisciplinary Team",
+    "description": "Team of healthcare professionals from different specialties working together for patient care.",
+    "category": "Healthcare Team",
+    "related": ["Team", "Collaborative Care"]
+  },
+  {
+    "id": "ams",
+    "abbreviation": "AMS",
+    "full_name": "Altered Mental Status",
+    "description": "Change in consciousness, confusion, or cognitive function requiring urgent evaluation.",
+    "category": "Clinical Terms",
+    "related": ["Delirium", "GCS", "Neuro"]
+  },
+  {
+    "id": "sob",
+    "abbreviation": "SOB",
+    "full_name": "Shortness of Breath / Dyspnea",
+    "description": "Difficulty breathing or feeling of breathlessness.",
+    "category": "Clinical Terms",
+    "related": ["Resp", "SpO2", "RR"]
+  },
+  {
+    "id": "cp",
+    "abbreviation": "CP",
+    "full_name": "Chest Pain",
+    "description": "Pain in chest area, cardiac causes require urgent evaluation.",
+    "category": "Clinical Terms",
+    "related": ["ACS", "MI", "ECG"]
+  },
+  {
+    "id": "nkda",
+    "abbreviation": "NKDA",
+    "full_name": "No Known Drug Allergies",
+    "description": "Patient has no documented allergies to medications.",
+    "category": "Clinical Terms",
+    "related": ["Allergy", "Drug Reaction"]
+  },
+  {
+    "id": "code-blue",
+    "abbreviation": "Code Blue",
+    "full_name": "Code Blue / Cardiac Arrest",
+    "description": "Emergency alert for cardiac or respiratory arrest requiring immediate resuscitation team response.",
+    "category": "Emergency",
+    "related": ["CPR", "Resuscitation", "ICU"]
+  },
+  {
+    "id": "code-red",
+    "abbreviation": "Code Red",
+    "full_name": "Code Red / Fire Emergency",
+    "description": "Hospital alert for fire emergency requiring evacuation protocols.",
+    "category": "Emergency",
+    "related": ["Emergency", "Safety"]
+  },
+  {
+    "id": "mdu",
+    "abbreviation": "MDU",
+    "full_name": "Medical Day Unit",
+    "description": "Facility for day procedures and treatments not requiring overnight admission.",
+    "category": "Hospital Departments",
+    "related": ["Day Surgery", "Outpatient"]
+  },
+  {
+    "id": "sicu",
+    "abbreviation": "SICU",
+    "full_name": "Surgical Intensive Care Unit",
+    "description": "ICU specifically for critically ill surgical patients.",
+    "category": "Hospital Departments",
+    "related": ["ICU", "Surgery"]
+  },
+  {
+    "id": "micu",
+    "abbreviation": "MICU",
+    "full_name": "Medical Intensive Care Unit",
+    "description": "ICU for critically ill medical (non-surgical) patients.",
+    "category": "Hospital Departments",
+    "related": ["ICU", "Medicine"]
+  },
+  {
+    "id": "nicu",
+    "abbreviation": "NICU",
+    "full_name": "Neonatal Intensive Care Unit",
+    "description": "ICU for critically ill newborn babies, especially premature infants.",
+    "category": "Hospital Departments",
+    "related": ["ICU", "KKH", "Neonatal"]
+  },
+  {
+    "id": "picu",
+    "abbreviation": "PICU",
+    "full_name": "Pediatric Intensive Care Unit",
+    "description": "ICU for critically ill children.",
+    "category": "Hospital Departments",
+    "related": ["ICU", "KKH", "Paeds"]
   }
 ]
